@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+  <title id="title">职位匹配与申请进度概览</title>
+  <desc id="desc">一个包含职位列表、匹配分数和申请进度的求职工作台视觉图。</desc>
+  <rect width="560" height="360" rx="8" fill="#eef4f3"/>
+  <rect x="26" y="28" width="508" height="304" rx="8" fill="#ffffff" stroke="#d8e3e1"/>
+  <rect x="50" y="54" width="190" height="24" rx="6" fill="#0f766e"/>
+  <rect x="50" y="92" width="120" height="10" rx="5" fill="#dbe5e3"/>
+  <rect x="184" y="92" width="82" height="10" rx="5" fill="#dbe5e3"/>
+  <rect x="50" y="126" width="236" height="68" rx="8" fill="#f8fbfb" stroke="#d8e3e1"/>
+  <circle cx="82" cy="160" r="20" fill="#2e6ee8"/>
+  <text x="82" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">AI</text>
+  <rect x="116" y="144" width="112" height="10" rx="5" fill="#263340"/>
+  <rect x="116" y="164" width="86" height="8" rx="4" fill="#8a99a8"/>
+  <rect x="238" y="146" width="30" height="30" rx="8" fill="#d9f0ed"/>
+  <path d="M246 161h14M253 154v14" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+  <rect x="50" y="210" width="236" height="68" rx="8" fill="#f8fbfb" stroke="#d8e3e1"/>
+  <circle cx="82" cy="244" r="20" fill="#de5b4d"/>
+  <text x="82" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">UX</text>
+  <rect x="116" y="228" width="126" height="10" rx="5" fill="#263340"/>
+  <rect x="116" y="248" width="74" height="8" rx="4" fill="#8a99a8"/>
+  <rect x="238" y="230" width="30" height="30" rx="8" fill="#fde5df"/>
+  <path d="m246 244 6 6 10-13" stroke="#de5b4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="58" width="176" height="108" rx="8" fill="#263340"/>
+  <rect x="344" y="82" width="86" height="10" rx="5" fill="#ffffff"/>
+  <rect x="344" y="106" width="126" height="8" rx="4" fill="#8a99a8"/>
+  <rect x="344" y="132" width="32" height="10" rx="5" fill="#de5b4d"/>
+  <rect x="386" y="124" width="32" height="18" rx="5" fill="#f2b84b"/>
+  <rect x="428" y="100" width="32" height="42" rx="5" fill="#76c7bd"/>
+  <rect x="470" y="88" width="12" height="54" rx="5" fill="#ffffff"/>
+  <rect x="320" y="188" width="176" height="96" rx="8" fill="#fff8e5" stroke="#f0d99d"/>
+  <circle cx="352" cy="222" r="17" fill="#b97914"/>
+  <path d="M348 222h8M352 218v8" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="382" y="210" width="72" height="9" rx="4.5" fill="#263340"/>
+  <rect x="382" y="230" width="92" height="7" rx="3.5" fill="#9a7d45"/>
+  <rect x="344" y="258" width="124" height="8" rx="4" fill="#f2d488"/>
+  <rect x="344" y="258" width="92" height="8" rx="4" fill="#b97914"/>
+  <path d="M56 310h448" stroke="#d8e3e1" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="108" cy="310" r="8" fill="#0f766e"/>
+  <circle cx="220" cy="310" r="8" fill="#2e6ee8"/>
+  <circle cx="332" cy="310" r="8" fill="#de5b4d"/>
+  <circle cx="444" cy="310" r="8" fill="#f2b84b"/>
+</svg>
